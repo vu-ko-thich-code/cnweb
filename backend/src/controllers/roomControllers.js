@@ -49,7 +49,7 @@ export async function updateRoom(req, res) {
         res.status(500).json({message: "Internal server error"});
     }
 }
-
+ 
 export async function deleteRoom(req, res) {
     try {
         const deletedRoom = await Room.findByIdAndDelete(req.params.id);
